@@ -1,4 +1,4 @@
-# Kim Guoyong (Leone Kim)
+# Leone Kim (Guoyong Kim)
 
 Email: [lordchiwoo@gmail.com](mailto:lordchiwoo@gmail.com)
 Phone: +82 10 2859 2148
@@ -7,125 +7,160 @@ Phone: +82 10 2859 2148
 
 ## 👋 About Me
 
-- As a backend/software developer with 13 years of experience, I don't just solve assigned tasks; I strive to understand the essence of a problem, discuss realistic constraints and users' true needs with stakeholders, and seek optimal solutions. I prioritize enhancing code quality and efficient collaboration, focusing on 'how to make it work well' rather than just 'how to make it work,' thereby providing maximum convenience and value to actual users.
-- With deep interest in various fields and a rapid domain learning ability, I have successfully led diverse projects. These include building automated systems by understanding and normalizing back-office users' work processes, and developing CRM solutions from scratch through direct communication with users. Starting in 2024, I began utilizing Cursor and Antigravity, and currently actively use cutting-edge AI development tools such as Claude Code and OpenCode to maximize development productivity.
-- In the era of AI, my particular strength lies in my speed-reading ability, which allows me to quickly skim AI outputs across Spec/Plan documents and source code. I can agilely identify areas for improvement and well-executed parts within these outputs, thereby driving an effective improvement loop.
+Over the past 13 years, I have built software across travel booking, logistics, accounting, and automotive sales. Throughout my career, I have prioritized **identifying the root cause of a problem and designing structures that can be continuously improved.**
+
+Rather than simply translating requirements into code, I focus on understanding actual user workflows and business goals first. I work directly with business stakeholders to analyze operational processes, automate repetitive manual tasks, and resolve structural issues in legacy systems.
+
+Since 2024, I have adopted AI-assisted development tools starting with Cursor and Antigravity, and I currently integrate AI agent tools such as Claude Code, Codex, and OpenCode across my daily workflow. In an environment where AI adoption is becoming standard, **I believe the real bottleneck is no longer generation speed, but review and judgment speed.** My strength lies in quickly skimming and grasping the core of AI-generated documentation and code, running iterative improvement loops, and ensuring the final output aligns with both the existing system architecture and business intent.
 
 ---
 
-## 🚀 Key Skills
+## 🚀 Core Competencies
 
--   **Backend Development:** Legacy code analysis and improvement
-    -   Analyzed complex authentication logic and spaghetti code throughout the login process of Company H's overseas sales system, refactoring it with Service/Facade/Rule Based Authentication patterns to dramatically enhance readability and maintainability.
--   **Database:** Advanced query writing, query/schema optimization
-    -   Contributed to query speed improvements by analyzing slow queries and applying indexing and partitioning strategies.
--   **DevOps:**
-    -   AWS Infrastructure Management: Experience operating various AWS services including EC2, RDS, S3, ALB, Route53.
-    -   Contributed to automating and stabilizing build, test, and deployment processes by building and utilizing Github/Gitlab CI/CD pipelines.
--   **Collaboration:** Leading planning/design phases
-    -   Led domain model design based on Domain-Driven Design (DDD) principles by technically analyzing business requirements.
-    -   In code reviews, I rapidly grasp code/review overviews through speed-reading, critically examine AI review results to decide on their adoption, and provide constructive feedback and guidance to fellow developers.
--   **AI-based Development Productivity Enhancement:**
-    -   Actively utilizes cutting-edge AI coding tools such as Cursor, Antigravity, and Claude Code to automate boilerplate code generation, propose refactoring for complex logic, and support efficient debugging, thereby increasing development productivity by [Quantitative Figure: X% or more] and shortening development cycles.
-    -   Possesses a unique strength in quickly skimming AI outputs across Spec/Plan documents and source code, agilely identifying areas for improvement and well-executed parts to drive an effective improvement loop. Proficient in learning and applying new technologies.
+Concrete examples and outcomes for each competency can be found in the `💼 Work Experience` section below.
 
----
+- **AI Agent-Driven Development & Recursive Workflow Improvement**
+  - Use AI not just as a code generator, but as a collaborative partner across requirement analysis, design, implementation, and verification. I quickly skim through large AI-generated specs, plans, and codebases to catch gaps or structural mismatches, iterating until the output fits the system architecture and business goals.
+  - **AI Governance & Setup Design:** Codified operational rules into `CLAUDE.md`, memory, and skills—covering approval boundaries (e.g., Git/external writes, read-only DB access), root-cause analysis order (source → call → log → DB), documentation/review standards, and handoff docs before context compaction. *(Reference: [One-Page Summary of My Claude Setup](./261203_클로드세팅이식_한장요약.md))*
+  - **Recursive Workflow Improvement:** Built scripts to compress and summarize monthly AI conversation logs, extracting recurring failures (2+ occurrences) and effective patterns to continuously update `CLAUDE.md`, memory, and tooling.
+  - **Context-Aware AI Adoption:** Adjust my intervention level and workflow based on project characteristics—distinguishing between tech-driven builds and change-heavy SI projects where evolving specs can degrade AI-generated code quality.
+  - Actively follow IT newsfeeds and the AI agent ecosystem, experimenting with new plugins and harnesses to selectively adopt what genuinely improves real-world development workflows.
+  - *(See `BNS Soft` and `Namerica Accountancy LLP` below for details.)*
 
-## 🛠️ Technical Stacks
+- **Stakeholder Collaboration & Shared Architecture Alignment**
+  - Communicate directly with business users and cross-functional teams to find practical solutions when requirements are ambiguous or technically constrained.
+  - Share planning documents with partner organizations (e.g., affiliated companies) with differing policies to align on shared architectures and standard structures for better operational efficiency.
+  - Keep code reviews and technical discussions focused by quickly surfacing core trade-offs, reducing unnecessary communication overhead, and sharing tested AI workflows with teammates.
+  - *(See `BNS Soft`, `Tour Marketing Korea`, and `Namerica Accountancy LLP` below for details.)*
 
--   **Programming Languages:**
-    -   Java (5 years - Spring/Spring Boot based system development/operation)
-    -   PHP (7 years - Legacy system analysis and migration)
-    -   JavaScript (5 years - Used Jquery etc. as a FullStack developer)
-    -   C#/C++ (2.5 years - Embedded, 3D graphics processing)
-    -   Python (0.5 years - Tools/MCP scripts, automation, data analysis)
-    -   JSP (0.5 years)
--   **Databases:**
-    -   MySQL (8.5 years - Performance optimization, large-scale data processing)
-    -   Tibero/Oracle (0.5 years - Enterprise environment experience)
--   **Others:** STM32 embedded development
--   **Cloud:** AWS (EC2, RDS, ALB, S3, Route53)
--   **Collaboration Tools:** Git, Jira, Confluence, Slack
--   **CI/CD:** GitLab CI/CD
--   **AI Agentic Tools:** Cursor, Antigravity, Claude Code, OpenCode (with oh-my-openagent)
+- **As-Is Legacy Analysis & To-Be Migration Design**
+  - Rapidly analyze legacy codebases and database structures to diagnose bottlenecks, then design maintainable, extensible To-Be architectures and data model mappings.
+  - *(See `Conseeplay` and `Tour Marketing Korea` below for details.)*
+
+- **Business Requirement Analysis & Data-Centric Design**
+  - Understand real-world operational flows before implementation and translate them into domain models (DDD), database schemas, and REST APIs.
+  - *(See `Namerica Accountancy LLP`, `Tour Marketing Korea`, and `Pongdang.com` below for details.)*
+
+- **Database & Infrastructure Operations**
+  - Experienced in slow query analysis, SQL tuning, DB schema refactoring, AWS infrastructure (EC2, RDS, S3, ALB, Route53) migration/operations, and GitLab CI/CD pipelines.
 
 ---
 
-## 💼 Experience
+## 🛠️ Tech Stack
 
-### Consiplay (Freelancer) *Nov 2025 - Present*
-*Tech Stack: Java (1.7), Spring Framework, Tibero, JSP, Nexacro*
--   Maintenance of H-Automotive company's overseas sales system.
--   Added and thoroughly refactored login service features.
-    -   Added FIDO/Google OTP functionality.
-    -   **Background:** To strengthen the security of the existing login service, FIDO/Google OTP functionality was added.
-    -   **Execution:** For improved maintainability, Fat Controller Logic was separated into Services, and Facade and Rule-Based Authentication were introduced for refactoring and enhancing new feature development productivity.
-    -   **Result:** Improved maintainability and expandability.
-
----
-
-### Namerica Accountancy LLP (Freelancer) *Sep 2024 - Nov 2025*
-*Tech Stack: Java, Spring Boot, AWS (EC2, RDS), JPA, MySQL, Stripe (Payment)*
--   Built a CRM system for customer acquisition, accounting task distribution, and progress tracking (Planning/Design/Development).
-    -   **Situation:** Manual customer management and task allocation led to highly-paid accountants spending time on manual back-office tasks rather than core accounting work.
-    -   **Execution:** Led the entire process from business requirement analysis to system architecture design (adhering to DDD and REST API principles where possible), data modeling (JPA+JPQL), backend development, and AWS infrastructure (EC2, RDS) deployment. Actively utilized AI coding tools like Cursor and Antigravity during this process to maximize initial development efficiency.
-    -   **Result:** The CRM system automated the unavoidable labor of manually sending and processing tax and monthly service-related requests and fee payment emails, which were previously managed via Excel, allowing accountants to focus on their primary work.
+- **Languages**
+  - Java (5 yrs — Spring/Spring Boot system development & operations)
+  - PHP (7 yrs — legacy system analysis & migration)
+  - JavaScript (5 yrs — jQuery)
+  - C#/C++ (2.5 yrs — embedded systems, 3D graphics processing)
+  - Python (0.5 yr — tooling/MCP scripts, token-saving & log compression automation, data analysis)
+  - JSP (0.5 yr)
+- **Databases**
+  - MySQL (8.5 yrs — performance optimization, large-scale data handling)
+  - PostgreSQL, Tibero/Oracle (0.5 yr — enterprise environments)
+- **Design & Engineering:** REST API, JPA, Domain Modeling, OOP, Legacy Refactoring, Kafka
+- **Cloud:** AWS (EC2, RDS, ALB, S3, Route53)
+- **CI/CD & Collaboration:** GitLab CI/CD, Git, Jira, Confluence, Slack
+- **AI Agentic Tools:** Claude Code, Codex, Cursor, Antigravity, OpenCode (with oh-my-openagent)
+- **Other:** STM32 Embedded Development
 
 ---
 
-### Tour Marketing Korea Inc. (Assistant Manager, IT Planning Team) *Sep 2018 - Apr 2024*
-*Tech Stack: PHP, CodeIgniter, MySQL, AWS EC2*
--   **Situation:** Low work efficiency for practitioners due to legacy user page/back-office systems, along with scalability and security vulnerabilities.
--   **Responsibilities:** Improved operational efficiency and scalability of cruise/car rental reservation platforms.
--   **Execution:**
-    -   Refactored legacy code and DB schemas, analyzed and improved slow queries.
-    -   Improved back-office work efficiency and automated settlements, reducing the scope of manual settlement tasks by 95%.
-    -   Migrated from KT Cloud to AWS EC2/RDS, improving security issues by utilizing VPC/ALB/WAF.
-    -   Migrated services from Legacy PHP to an MVC framework (CodeIgniter), enhancing code readability, maintainability, and development productivity.
-    -   Led the initial architecture design and tech stack selection for the car rental service Java/Spring Boot migration.
-        -   Assisted in planning, and led infrastructure, DB, and domain design, and built some services.
-        -   Project halted due to management reasons.
+## 💼 Work Experience
+
+### BNS Soft (Freelance / Principal Engineer) *Jun 2026 – Present*
+*Tech Stack: Java 21, Spring Boot 4.1, PostgreSQL, Kafka, Claude Code, Codex*
+- Next-generation domestic sales system project for H Automotive (In Progress)
+- Developed backend services for the quotation and reservation system used by branch and dealership sales representatives
+- **Shared Module Architecture Unification (Hyundai/Kia):** Coordinated requirements with counterparts across both companies despite differing policies, unifying common architectures—including Notification, Kafka, and Paperless (Docshub)—to improve operational efficiency
+- **AI Agent Development Environment:** Applied script-based monthly AI log compression/retrospectives to recursively update `CLAUDE.md`, memory, and scripts, establishing token-saving scripts, approval boundaries, and analysis standards *(see link in `Core Competencies` above)*
 
 ---
 
-### Dino Co., Ltd. (Manager, Development Team) *May 2017 - Sep 2018*
--   Newly developed a BIM (Building Information Management) system for S-company/H-company semiconductor plants.
--   Developed import/export functionalities for 3D graphics programs (Revit, 3DS Max) using C#/C++.
--   Researched and developed Spatial Data Structures for PointCloud Data Rendering (e.g., utilized Octree, KD-Tree and applied them to actual systems).
+### Conseeplay (Freelance / Principal Engineer) *Nov 2025 – Apr 2026*
+*Tech Stack: Java 1.7, Spring Framework, Tibero, JSP, Nexacro*
+- Maintenance and full refactoring of the login service for H Automotive’s overseas sales system
+- **Background:** Needed to introduce FIDO and Google OTP multi-factor authentication to strengthen login security
+- **Action:** Analyzed the As-Is authentication flow, decomposed tangled Fat Controller logic into Service layers, and applied Facade and Rule-Based Authentication patterns for the To-Be architecture
+- **Result:** Established an extensible structure allowing new authentication methods to be added without breaking existing features, improving maintainability
+- *(Ended upon contract completion)*
 
 ---
 
-### Real Identity Co., Ltd. (Researcher) *Mar 2016 - May 2017*
--   Researched and developed biometric fingerprint identification algorithms. Developed STM32 firmware using C#/C++.
+### Namerica Accountancy LLP (Freelance) *Sep 2024 – Oct 2025*
+*Tech Stack: Java, Spring Boot, JPA, MySQL, AWS (EC2, RDS), Stripe*
+- End-to-end build (planning, design, development) of a CRM system for client onboarding, accounting task assignment, progress tracking, and billing
+- **Situation:** Manual client management and task allocation forced accountants to spend valuable time on back-office administrative work
+- **Action:** Led the full lifecycle—business requirement analysis, architecture design (following DDD and REST API principles), data modeling (JPA/JPQL), backend development, AWS deployment, and Stripe payment integration. Leveraged AI coding tools (Cursor, Antigravity) to accelerate early-stage development
+- **Result:** Automated email/Excel-based document requests and billing workflows so accountants could focus on core accounting work
+- *(Project completed)*
 
 ---
 
-### Pongdang.com (Manager, Development Team) *Mar 2015 - Mar 2016*
--   Maintained shopping mall and developed new WMS using PHP, MySQL.
+### Tour Marketing Korea (Deputy General Manager, IT Planning Team) *Sep 2018 – Apr 2024*
+*Tech Stack: PHP, CodeIgniter, Java, Spring Boot, MySQL, AWS*
+- Improved operational efficiency and scalability of cruise and rental car booking platforms
+- **Situation:** Legacy user-facing and back-office systems caused low operational efficiency
+- **Action:**
+  - Analyzed As-Is legacy PHP code and migrated it to an MVC framework (CodeIgniter), improving DB schemas and optimizing slow queries
+  - Built automated validation logic and clearer views for settlement data consistency
+  - Migrated infrastructure from KT Cloud to AWS (EC2, RDS), strengthening security with VPC, ALB, and WAF
+  - Led initial architecture, tech stack selection, and data/domain design for migrating the rental car service to Java/Spring Boot *(halted due to business reasons)*
+- **Result:** Reduced manual settlement workload by 95% and improved maintainability and operational efficiency
 
 ---
 
-### Realfont (Researcher) *Sep 2013 - Mar 2015*
--   Maintained an app for creating personalized handwritten fonts using Android, PHP, C.
+### Dino Co., Ltd. (Manager, Development Team) *May 2017 – Sep 2018*
+*Tech Stack: C#, C++, Revit, 3DS Max*
+- Developed a new BIM (Building Information Management) system for semiconductor plant design (clients: S and H)
+- Built BIM data import/export plugins for 3D graphics tools (Revit, 3DS Max)
+- Researched and developed spatial data structures for point cloud data rendering
 
 ---
 
-### KAIST SBIE Lab (Researcher) *Aug 2010 - Nov 2011*
--   Researched visualization of gene/protein expression graphs within cells using JAVA.
+### RealIdentity Co., Ltd. (Senior Researcher) *Mar 2016 – May 2017*
+*Tech Stack: C, C++, C#, STM32*
+- Researched and developed biometric fingerprint liveness detection algorithms (real vs. spoofed)
+- Implemented STM32 firmware verification and built a PC demo GUI
+- **Outcome:** Supplied the algorithm to the Public Procurement Service (PPS) fingerprint security token and KT Wizstick2
+
+---
+
+### Pongdang.com (Manager, Development Team) *Mar 2015 – Mar 2016*
+*Tech Stack: PHP, Java, MySQL, CodeIgniter, ZPL*
+- Maintained e-commerce customer and admin web pages
+- Developed a new order-integrated WMS for a DHL 3PL fulfillment center (barcode printing and digitizing Picking, Inspection, and Sending workflows)
+
+---
+
+### RealFont (Researcher) *Sep 2013 – Mar 2015*
+*Tech Stack: Java, Android, PHP, MySQL, C, JNI, Netty*
+- Maintained an Android handwriting font creation app, PHP server, and MySQL database
+- Developed and maintained a JNI-based C font conversion core engine and a Java/Netty API server
+
+---
+
+### KAIST SBIE Lab (Postdoctoral Researcher) *Aug 2010 – Nov 2011*
+*Tech Stack: Java, C++*
+- Researched and developed a graph visualization tool for intracellular gene and protein expression networks
 
 ---
 
 ## 🎓 Education
 
-### KAIST, Department of Bio and Brain Engineering
-*Master's (Aug 2008 - Aug 2010)*
--   Researched digital circuit design using evolutionary algorithms (C++, Java, MATLAB).
+### KAIST — Bio and Brain Engineering
+*M.S. (Aug 2008 – Aug 2010)*
+- Research on digital circuit design using evolutionary algorithms (C++, Java, MATLAB)
 
-### Hansung University, Department of Information and Communication Engineering
-*Bachelor's (Mar 2001 - Aug 2008)*
--   Designed an 8-bit MCU using FPGA.
+### Hansung University — Information and Communication Engineering
+*B.S. (Mar 2001 – Aug 2008)*
+- Project: Designing an 8-bit MCU using FPGA
 
 ---
+
+## 🗣️ Languages
+- **English:** Business proficiency (TOEIC 905, OPIc IM3)
+- **Korean:** Native
 
 ## 🗣️ Languages
 -   English: Business Level (TOEIC 905, OPIC IM3)
