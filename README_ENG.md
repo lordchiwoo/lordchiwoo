@@ -7,11 +7,11 @@ Phone: +82 10 2859 2148
 
 ## 👋 About Me
 
-Over the past 13 years, I have built software across travel booking, logistics, accounting, and automotive sales. Throughout my career, I have prioritized **identifying the root cause of a problem and designing structures that can be continuously improved.**
+Over the past 13 years, I have built software across travel booking, logistics, accounting, and automotive sales. Throughout my career, I have prioritized **identifying the root cause of a problem and designing structures that can be continuously improved.** Except for the recent automotive projects, I have mostly worked as the lead full-stack developer and planner in teams of five or fewer, owning everything from requirements analysis through design, implementation, and operations.
 
 Rather than simply translating requirements into code, I focus on understanding actual user workflows and business goals first. I work directly with business stakeholders to analyze operational processes, automate repetitive manual tasks, and resolve structural issues in legacy systems.
 
-Since 2024, I have adopted AI-assisted development tools starting with Cursor and Antigravity, and I currently integrate AI agent tools such as Claude Code, Codex, and OpenCode across my daily workflow. In an environment where AI adoption is becoming standard, **I believe the real bottleneck is no longer generation speed, but review and judgment speed.** My strength lies in quickly skimming and grasping the core of AI-generated documentation and code, running iterative improvement loops, and ensuring the final output aligns with both the existing system architecture and business intent.
+Since 2024, I have adopted AI-assisted development tools starting with Cursor and Antigravity, and I currently integrate AI agent tools such as Claude Code, Codex, and OpenCode across my daily workflow. In an environment where AI adoption is becoming standard, **I believe the real bottleneck is no longer generation speed, but review and judgment speed.** My strength lies in quickly skimming and grasping the core of AI-generated documentation and code, running iterative improvement loops, and ensuring the final output aligns with both the existing system architecture and business intent. Grounded in CS knowledge and development experience, I approach new technologies top-down through AI, judging adoption necessity from an architecture perspective and picking up usage quickly.
 
 ---
 
@@ -72,7 +72,7 @@ Concrete examples and outcomes for each competency can be found in the `💼 Wor
 *Tech Stack: Java 21, Spring Boot 4.1, PostgreSQL, Kafka, Claude Code, Codex*
 - Next-generation domestic sales system project for H Automotive (In Progress)
 - Developed backend services for the quotation and reservation system used by branch and dealership sales representatives
-- **Shared Module Architecture Unification (Hyundai/Kia):** Coordinated requirements with counterparts across both companies despite differing policies, unifying common architectures—including Notification, Kafka, and Paperless (Docshub)—to improve operational efficiency
+- Hyundai-Kia common module coordination: as the Kia-side lead for Notification, Kafka consumer, and Paperless, defined the common/company-specific boundary, shared plans, commit hashes, and class paths with Hyundai counterparts, and raised MRs directly on their side when needed to align both structures for maintainability.
 - **AI Agent Development Environment:** Applied script-based monthly AI log compression/retrospectives to recursively update `CLAUDE.md`, memory, and scripts, establishing token-saving scripts, approval boundaries, and analysis standards *(see link in `Core Competencies` above)*
 
 ---
@@ -80,8 +80,7 @@ Concrete examples and outcomes for each competency can be found in the `💼 Wor
 ### Conseeplay (Freelance / Principal Engineer) *Nov 2025 – Apr 2026*
 *Tech Stack: Java 1.7, Spring Framework, Tibero, JSP, Nexacro*
 - Maintenance and full refactoring of the login service for H Automotive’s overseas sales system
-- **Background:** Needed to introduce FIDO and Google OTP multi-factor authentication to strengthen login security
-- **Action:** Analyzed the As-Is authentication flow, decomposed tangled Fat Controller logic into Service layers, and applied Facade and Rule-Based Authentication patterns for the To-Be architecture
+- Unified member-information validation logic that was duplicated and partially missing across controllers in an overseas sales system over 20 years old into DTOs and a validation service (Facade, Rule Based Authentication), and improved it into an extensible structure introducing FIDO and Google OTP.
 - **Result:** Established an extensible structure allowing new authentication methods to be added without breaking existing features, improving maintainability
 - *(Ended upon contract completion)*
 
@@ -103,7 +102,7 @@ Concrete examples and outcomes for each competency can be found in the `💼 Wor
 - **Situation:** Legacy user-facing and back-office systems caused low operational efficiency
 - **Action:**
   - Analyzed As-Is legacy PHP code and migrated it to an MVC framework (CodeIgniter), improving DB schemas and optimizing slow queries
-  - Built automated validation logic and clearer views for settlement data consistency
+  - Cruise settlement structuring: classified deduction items by burden bearer and automated category-level compensation processes, minimizing manual calculation and reconciliation in a settlement structure accumulated over roughly 10 years; integrity checks now run from the confirmation-entry stage.
   - Migrated infrastructure from KT Cloud to AWS (EC2, RDS), strengthening security with VPC, ALB, and WAF
   - Led initial architecture, tech stack selection, and data/domain design for migrating the rental car service to Java/Spring Boot *(halted due to business reasons)*
 - **Result:** Reduced manual settlement workload by 95% and improved maintainability and operational efficiency
